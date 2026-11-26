@@ -1,4 +1,4 @@
-@import url('../libs/app_collection/resources/styles-hbrs.css');
+@import url('../../libs/app_collection/resources/styles-hbrs.css');
 @import url('./page.css');
 
 .app-collection { background: transparent; border: 0; padding: 0; border-radius: 0; font-family: "Segoe UI", Arial, sans-serif; color: #16394c; }
@@ -7,7 +7,7 @@
 .app-collection:has(.ac-nav button[hidden]) > .ac-heading {
   position: relative; isolation: isolate; overflow: hidden; box-sizing: border-box;
   color: white; background: #073b57; font-size: clamp(2.3rem, 5.8vw, 5rem); font-weight: 650;
-  letter-spacing: -.052em; margin: 0; padding: clamp(40px, 6vw, 86px) 5%; line-height: 1.08;
+  letter-spacing: -.052em; margin: clamp(16px, 2vw, 24px) 0 0; padding: clamp(40px, 6vw, 86px) 5%; line-height: 1.08;
 }
 .app-collection:has(.ac-nav button[hidden]) > .ac-heading::after {
   content: ''; position: absolute; inset: 0 0 0 auto; width: 39%; z-index: -1;

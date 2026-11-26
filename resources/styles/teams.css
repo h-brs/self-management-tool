@@ -1,0 +1,63 @@
+@import url('https://cdn.jsdelivr.net/gh/ccmjs/teambuild@v2.0.0/resources/styles.css');
+
+.root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.root .toolbar {
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px clamp(12px, 2.5%, 24px);
+  border: 0;
+  border-inline-start: 5px solid var(--tb-highlight);
+  background: #e2eff5;
+}
+
+.root .totals::before, .root .editor h2::before {
+  width: 3.5rem;
+  height: auto;
+  aspect-ratio: 143 / 60;
+}
+
+.root .editor {
+  width: 38rem;
+  max-width: calc(100% - 1rem);
+  padding-inline: clamp(.75rem, 4vw, 1.875rem);
+}
+
+.root .editor h2 {
+  flex-wrap: wrap;
+  font-size: clamp(1rem, 4.8vw, 1.5625rem);
+}
+
+.root .team-card {
+  padding: clamp(16px, 2.5%, 26px);
+  border-top: 4px solid #99cadd;
+  box-shadow: none;
+}
+
+.root .team-card.empty { border-style: solid; }
+.root .team-card.mine { border-color: var(--tb-accent); border-top-color: var(--tb-highlight); }
+.root .team-card .team-number { padding-inline: 0; color: var(--tb-accent-hover); background: transparent; }
+.root .team-card .team-number::before { content: none; }
+.root .team-heading { min-height: 44px; }
+.root .team-heading h2 { color: #073b57; }
+.root .member + .member { border-top: 1px solid #dfebf0; }
+
+.root .button { border-radius: var(--tb-radius); }
+.root .button.primary:disabled {
+  opacity: 1;
+  color: var(--tb-muted);
+  background: #e8eff2;
+  border-color: var(--tb-border);
+}
+
+@container teambuild (max-width: 620px) {
+  .root .toolbar:has(.user-area) { display: flex; }
+  .root .sync { flex-wrap: wrap; gap: 8px; }
+  .root .sync .sync-mode { display: inline; }
+}
